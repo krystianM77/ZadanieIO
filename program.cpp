@@ -22,5 +22,12 @@ int main(){
 	cin>> n;
 	cout<<n<<" "<<fib(n)<<endl;
 
+	if(n < 0){
+		cout<<"Podana liczba jest ujemna"<<endl;
+		return 1;
+	}
+
+	cout<<n<<endl;
+
 	return 0;
 }
